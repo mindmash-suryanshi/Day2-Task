@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form</title>
+</head>
+<body bgcolor="#004b66">
+    <center>
+    <table border="1" cellpadding="10">
+        <tr bgcolor="#80dfff"><td>
+    <center><h1>Contact Form</h1></center>
+    </td></tr>
+    <tr bgcolor="#ccf2ff"><td>
+    <form action="/submit_contact" method="POST"> 
+        <br>
+        <label for="Fullname"><img src="https://img.icons8.com/?size=100&id=11779&format=png&color=000000" height="20px" width="20px"> <b>Full Name</b>
+            <br></label>
+        <input type="text" name="name" placeholder="Enter your full name" required><br><br>
+
+        <label for="email"><img src="https://img.icons8.com/?size=100&id=12623&format=png&color=000000" height="20px" width="20px">
+             <b>Email</b><br></label>
+        <input type="email" name="email" placeholder="Enter your email" required><br><br>
+
+        <label for="subject"><img src="https://img.icons8.com/?size=100&id=25213&format=png&color=000000" height="20px" width="20px">
+             <b>Subject</b><br></label>
+        <input type="text"  name="subject" placeholder="Enter the subject" required><br><br>
+
+        <label for="message"><img src="https://img.icons8.com/?size=100&id=37966&format=png&color=000000" width="20px" height="20px"><b>Message</b><br></label>
+        <textarea name="message" rows="5" cols="40" placeholder="Enter your message" required></textarea><br><br>
+
+        <center><button type="submit"><B>SEND MESSAGE</B></button></center>
+    </form>
+    </td></tr>
+    </table>
+    </center>
+</body>
+</html>
