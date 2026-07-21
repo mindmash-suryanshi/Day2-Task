@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body bgcolor="#003300">
+    <center>
+    <table border="2" cellpadding="10">
+    <tr bgcolor="#b3ffb3"><td>
+    <h1>Student Registration Form</h1>
+    </td></tr>
+    <tr bgcolor="#e6ffe6"><td>
+    <form action="/submit_registration" method="POST">
+        <label for="Fullname"><img src="https://img.icons8.com/?size=100&id=11779&format=png&color=000000" height="20px" width="20px">
+            <b>Full Name</b></label><br>
+        <input type="text"  name="fullname" placeholder="Enter your name" required><br><br>
+
+        <label for="Email"><img src="https://img.icons8.com/?size=100&id=12623&format=png&color=000000" height="20px" width="20px">
+            <b>Email</b></label><br>
+        <input type="email" name="email" placeholder="Enter your email" required><br><br>
+
+        <label for="Phone"><img src="https://img.icons8.com/?size=100&id=9730&format=png&color=000000" height="20px" width="20px">
+            <b>Phone Number</b></label><br>
+        <input type="number" name="phone" maxlength="10" placeholder="Enter your phone num" required><br><br>
+
+         <label for="gender"><img src="https://img.icons8.com/?size=100&id=11780&format=png&color=000000" height="20px" width="20px">
+            <b>Gender</b></label><br>
+        <input type="radio" name="gender" value="male" required> Male
+        <input type="radio" name="gender" value="female" required> Female
+        <input type="radio" name="gender" value="other" required> Other<br><br>
+
+        <label for="dob"><img src="https://img.icons8.com/?size=100&id=10053&format=png&color=000000" height="20px" width="20px">
+            <b>Date of Birth</b></label><br>
+        <input type="date" name="dob" required><br><br>
+
+       
+
+        <label for="course"><img src="https://img.icons8.com/?size=100&id=25213&format=png&color=000000" height="20px" width="20px">
+            <b>Course</b></label><br>
+        <select name="course" required>
+            <option value="">Select a course</option>
+            <option value="computer_science">Computer Science</option>
+            <option value="mathematics">Mathematics</option>
+            <option value="physics">Physics</option>
+            <option value="chemistry">Chemistry</option></select><br><br>
+
+
+        <center><button type="submit"><b>REGISTER</b></button></center>
+    </form>
+    </td></tr>
+    </table>
+    </center>
+</body>
+</html>
